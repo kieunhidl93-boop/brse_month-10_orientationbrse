@@ -1,5 +1,6 @@
-let number= 100;
+let number=  Number(prompt("Nhập số tiền USD"));
 
 let tygia=25000;
-console.log("Tien Viet la:"+(number*tygia)+"đ");
-document.write("Tien Viet la:"+number*tygia+"đ")
+let tienViet= number*tygia;
+console.log("Tien Viet la:"+tienViet.toLocaleString("vi-VN")+"đ");
+document.write("Tien Viet la:"+tienViet.toLocaleString("vi-VN")+"đ")
